@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0px;
+}
+
+header {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+header button {
+  background: #eee;
+  border: none;
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+header button:hover {
+  background: #bbb;
+}
+
+header button.active {
+  background: #222;
+  color: white;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f5f7fa;
+  color: #222;
+  line-height: 1.6;
+}
+
+h4 {
+  margin-bottom: 8px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+.nav {
+  border-bottom: 1px solid #999;
+  padding-bottom: 10px;
+  margin-bottom: 5px;
+}
+
+.content {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  display: none;
+}
+
+.content.active {
+  display: block;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.tags {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.tags::before {
+  content: "Tech:";
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  header button {
+    display: block;
+    margin-bottom: 8px;
+    width: 100%;
+  }
+}
